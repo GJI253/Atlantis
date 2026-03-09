@@ -1,0 +1,5 @@
+model\Ninja.class
+model\Mission.class
+model\RangoMission.class
+com\mycompany\atlantis\Atlantis.class
+service\Aldea.class
